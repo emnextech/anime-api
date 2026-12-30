@@ -4,9 +4,8 @@
     <strong>One API for Anime — ad‑free streams (SUB &amp; DUB) + rich AniList metadata as clean JSON</strong>
   </p>
   <p align="center">
-    <a href="https://developers.7lm.app">Portal</a> &middot;
+    <a href="https://developers.7lm.app"><strong>Get a free key</strong></a> &middot;
     <a href="https://developers.7lm.app/docs/anime">Documentation</a> &middot;
-    <a href="https://developers.7lm.app/pricing">Pricing</a> &middot;
     <a href="https://developers.7lm.app/status">Status</a> &middot;
     <a href="https://t.me/bughunter31">Telegram</a>
   </p>
@@ -14,10 +13,13 @@
 
 ---
 
+[![Free key](https://img.shields.io/badge/API%20key-Free-brightgreen)](https://developers.7lm.app)
 [![API Status](https://img.shields.io/badge/API-Online-brightgreen)](https://developers.7lm.app/status)
 [![Streams](https://img.shields.io/badge/Streams-Ad--free%20HLS-blue)](https://developers.7lm.app/docs/anime)
 [![Audio](https://img.shields.io/badge/Audio-SUB%20%C2%B7%20DUB-orange)](https://developers.7lm.app/docs/anime)
 [![One key](https://img.shields.io/badge/One%20key-Movies%20%2B%20Anime%20%2B%20Manga%20%2B%20Music-8a5cf6)](https://developers.7lm.app)
+
+> **🔑 Free API key.** Sign up at **[developers.7lm.app](https://developers.7lm.app)** and start building. No credit card needed.
 
 ## Overview
 
@@ -130,21 +132,12 @@ x-api-key: YOUR_API_KEY
 Register at **[developers.7lm.app](https://developers.7lm.app)** for a free key. The same key
 works across Movies, Anime, Manga and Music. You never need your own AniList key.
 
-## Pricing
+## Free key
 
-One plan covers movies, TV, anime, manga and music. Movies and anime share the video hours.
+Every account gets a free key. It includes 10 video hours a month, shared by movies and anime, up to 1,000 anime requests a day, and
+1,000 manga and 1,000 music requests a day. One key covers movies, TV, anime, manga and music.
 
-| Plan | Price | Video hours / month | Manga and music requests / day | Support |
-|------|-------|---------------------|--------------------------------|---------|
-| Free | $0 | 10 | 1,000 each | Community |
-| Starter | $3/mo | 500 | 10,000 each | Standard |
-| Pro | $8/mo | 1,500 | 10,000 each | Priority |
-| Max | $199/yr | 4,000 | 10,000 each | Priority |
-
-Free keys can make 1,000 anime requests a day. Paid plans have no daily anime request limit and can
-add 500 more hours for $3.
-
-[View pricing →](https://developers.7lm.app/pricing)
+[Get your free key →](https://developers.7lm.app)
 
 ## Sample Responses
 
@@ -218,7 +211,6 @@ dubbed episodes a title has.
 
 - **Portal & dashboard**: [developers.7lm.app](https://developers.7lm.app)
 - **Docs**: [developers.7lm.app/docs/anime](https://developers.7lm.app/docs/anime)
-- **Pricing**: [developers.7lm.app/pricing](https://developers.7lm.app/pricing)
 - **Status**: [developers.7lm.app/status](https://developers.7lm.app/status)
 - **Telegram**: [@bughunter31](https://t.me/bughunter31)
 - **Email**: support@7lm.app
