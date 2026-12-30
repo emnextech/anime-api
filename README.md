@@ -19,9 +19,6 @@
 [![Audio](https://img.shields.io/badge/Audio-SUB%20%C2%B7%20DUB-orange)](https://developers.7lm.app/docs/anime)
 [![One key](https://img.shields.io/badge/One%20key-Movies%20%2B%20Anime%20%2B%20Manga%20%2B%20Music-8a5cf6)](https://developers.7lm.app)
 
-> **Moving from the EmnexAnime API?** This is its new home. Free keys for `api.emnexanime.site` stop working on
-> **6 January 2027 at 00:00 UTC**. See [how to move](#moving-from-the-emnexanime-api).
-
 ## Overview
 
 **7lm Anime API** is a hosted REST API that gives your app everything it needs to build an anime
@@ -217,19 +214,12 @@ A: **AniList ids** everywhere. For streams you can also use a MyAnimeList id wit
 A: Yes, where a dub exists. Add `?type=dub` to the sources request, and use `/anime/avail` to see how many
 dubbed episodes a title has.
 
-## Moving from the EmnexAnime API
-
-1. Get a free key at [developers.7lm.app](https://developers.7lm.app). If you already have a 7lm key, use that one.
-2. Change `https://api.emnexanime.site/api` to `https://api.7lm.app/anime`. The rest of each address stays the same.
-3. Send your new key in the same `x-api-key` header.
-
 ## Links
 
 - **Portal & dashboard**: [developers.7lm.app](https://developers.7lm.app)
 - **Docs**: [developers.7lm.app/docs/anime](https://developers.7lm.app/docs/anime)
 - **Pricing**: [developers.7lm.app/pricing](https://developers.7lm.app/pricing)
 - **Status**: [developers.7lm.app/status](https://developers.7lm.app/status)
-- **Movies & TV API**: [emnextech/movie-rest-api](https://github.com/emnextech/movie-rest-api)
 - **Telegram**: [@bughunter31](https://t.me/bughunter31)
 - **Email**: support@7lm.app
 

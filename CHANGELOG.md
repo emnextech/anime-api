@@ -1,6 +1,6 @@
 # Changelog
 
-A high‑level history of developer‑facing changes to the 7lm Anime API (formerly EmnexAnime).
+A high‑level history of developer‑facing changes to the 7lm Anime API.
 We follow a stability promise: documented response fields are **additive** —
 existing fields won't be removed or renamed without a deprecation notice here.
 
@@ -8,9 +8,8 @@ existing fields won't be removed or renamed without a deprecation notice here.
 > Questions: **[@bughunter31](https://t.me/bughunter31)** on Telegram.
 
 ## 2026‑12
-- **Now part of 7lm** — new base URL `https://api.7lm.app/anime`, with one key for
+- **One key for everything** — base URL `https://api.7lm.app/anime`, with one key for
   anime, movies, manga and music.
-- Free keys for `api.emnexanime.site` stop working on 6 January 2027 at 00:00 UTC.
 
 ## 2026‑11
 - **Multi‑server streaming** — sources now expose **two servers** (HD‑1, HD‑2)
